@@ -1,0 +1,6 @@
+{
+  "name": "PeptiForge",
+  "description": "An AI-powered peptide generating & molecular docking platform with comprehensive CDMO services and sequence analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
